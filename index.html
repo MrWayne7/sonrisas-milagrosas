@@ -11,7 +11,9 @@
 <meta property="og:description" content="Nosotros colocamos las sonrisas, Dios hace el milagro. Brigadas de salud y amor para las veredas del Meta.">
 <meta property="og:locale" content="es_CO">
 <meta property="og:url" content="https://sonrisas-milagrosas.pages.dev/">
-<meta property="og:image" content="https://sonrisas-milagrosas.pages.dev/img/comunidad.webp">
+<meta property="og:image" content="https://sonrisas-milagrosas.pages.dev/img/cabu-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://sonrisas-milagrosas.pages.dev/">
 <script type="application/ld+json">
@@ -33,6 +35,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
+<link rel="preload" as="image" href="./img/cabu-rio.webp" imagesrcset="./img/cabu-rio-m.webp 900w, ./img/cabu-rio.webp 1800w, ./img/cabu-rio-xl.webp 2400w" imagesizes="100vw" fetchpriority="high">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315337e'/%3E%3Cpath fill='%23fff' d='M14 40c6-2 10-6 13-12 2 5 6 8 12 8-3 5-9 9-15 9-4 0-8-2-10-5z'/%3E%3Cpath fill='%23f7b733' d='M39 20c4 0 7 3 7 7 0 6-5 13-13 16 2-4 3-8 2-12 4-2 6-5 4-11z'/%3E%3C/svg%3E">
 
 <style>
@@ -53,9 +56,9 @@ html.lock{overflow:hidden}
 body{font-family:var(--fbody);color:var(--tinta);background:var(--crema);line-height:1.6;overflow-x:hidden;font-weight:600}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spacing:-.01em}
+h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.03;letter-spacing:-.028em}
 .wrap{width:min(1180px,100%);margin-inline:auto;padding-inline:var(--pad)}
-.eyebrow{font-family:var(--fbody);font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rojo)}
+.eyebrow{font-family:var(--fbody);font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--rojo)}
 .btn{display:inline-flex;align-items:center;gap:.55em;font-family:var(--fbody);font-weight:800;font-size:1rem;padding:.95em 1.5em;border-radius:100px;border:2px solid transparent;cursor:pointer;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .2s,color .2s;will-change:transform}
 .btn:hover{transform:translateY(-3px)}
 .btn-oro{background:var(--oro);color:var(--azul);box-shadow:0 12px 30px -10px rgba(247,183,51,.7)}
@@ -73,9 +76,9 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
 .brand{display:flex;align-items:center;gap:12px;font-family:var(--fdisplay);font-weight:600;font-size:1.12rem;color:#fff;transition:color .4s}
 #nav.solid .brand{color:var(--azul)}
 .brand .mark{width:42px;height:42px;flex:none;border-radius:12px;background:var(--azul);display:grid;place-items:center;box-shadow:var(--sombra)}
-.brand .mark svg{width:26px;height:26px}
+.brand .mark svg{width:26px;height:26px;color:#fff}
 .brand small{display:block;font-family:var(--fbody);font-weight:800;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
-.nav-links{display:flex;align-items:center;gap:28px;font-weight:800;font-size:.95rem}
+.nav-links{display:flex;align-items:center;gap:22px;font-weight:800;font-size:.95rem}
 .nav-links a{color:#fff;opacity:.92;transition:color .4s,opacity .2s}
 .nav-links a:hover{opacity:1}
 #nav.solid .nav-links a{color:var(--tinta)}
@@ -84,7 +87,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
 #nav.solid .burger{background:rgba(21,51,126,.1)}
 .burger i{width:20px;height:2px;background:#fff;border-radius:2px;transition:.3s}
 #nav.solid .burger i{background:var(--azul)}
-@media(max-width:920px){
+@media(max-width:1080px){
   .nav-links{display:none}
   .nav-cta .btn-line{display:none}
   .burger{display:flex}
@@ -96,13 +99,19 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
 #menu .m-foot{margin-top:28px;font-family:var(--fbody);font-weight:700;opacity:.8;font-size:.95rem;line-height:1.8}
 
 /* ---------- HERO ---------- */
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;
-  background:linear-gradient(180deg,#2c49a8 0%,#4f6fd6 34%,#9fb3ef 60%,#f6c58a 86%,#ffe3b8 100%)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:#1b2f6e}
+.hero-photo{position:absolute;inset:-4% 0 0 0;width:100%;height:108%;object-fit:cover;object-position:50% 62%;will-change:transform}
+.hero-tint{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(18,32,92,.86) 0%,rgba(24,48,130,.6) 34%,rgba(30,50,120,.18) 62%,rgba(18,26,58,.34) 100%),
+  linear-gradient(90deg,rgba(14,24,70,.5) 0%,rgba(14,24,70,0) 62%)}
+.hero-place{position:absolute;left:var(--pad);bottom:34px;z-index:4;color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.02em;opacity:.85;display:flex;align-items:center;gap:8px}
+.hero-place::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--oro-2);box-shadow:0 0 0 4px rgba(255,207,92,.25)}
+@media(max-width:720px){.hero-place{display:none}}
 .hero-sky{position:absolute;inset:0;overflow:hidden}
 .sun{position:absolute;left:50%;top:62%;width:min(60vw,560px);aspect-ratio:1;transform:translate(-50%,-50%);
   background:radial-gradient(circle,rgba(255,240,205,.95),rgba(255,221,160,.5) 38%,transparent 66%);filter:blur(4px)}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%}
-.hero-grad-bottom{position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--crema))}
+.hero-grad-bottom{position:absolute;inset:auto 0 0 0;height:9%;background:linear-gradient(transparent,var(--crema))}
 .hero-in{position:relative;z-index:3;width:min(1180px,100%);margin-inline:auto;padding:120px var(--pad) 90px;color:#fff}
 .hero .kicker{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
   padding:.5em 1em;border-radius:100px;font-weight:800;font-size:.82rem;letter-spacing:.04em;backdrop-filter:blur(6px);margin-bottom:26px}
@@ -111,11 +120,11 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
 .hero h1 .glow{color:var(--oro-2)}
 .hero p.lead{margin-top:22px;max-width:46ch;font-size:clamp(1.05rem,1.8vw,1.35rem);font-weight:700;color:rgba(255,255,255,.95);text-shadow:0 2px 20px rgba(10,20,60,.25)}
 .hero-cta{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px}
-.hero-scroll{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:4;color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:.9}
+.hero-scroll{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:4;color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:.9}
 .hero-scroll .mouse{width:26px;height:42px;border:2px solid #fff;border-radius:16px;position:relative}
 .hero-scroll .mouse::before{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;background:#fff;border-radius:3px;transform:translateX(-50%);animation:wheel 1.5s infinite}
 @keyframes wheel{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,12px)}}
-.hero-stats{position:absolute;right:var(--pad);bottom:34px;z-index:4;display:flex;gap:26px;color:#fff}
+.hero-stats{position:absolute;right:var(--pad);bottom:104px;z-index:4;display:flex;gap:26px;color:#fff}
 .hero-stats div b{font-family:var(--fdisplay);font-size:1.8rem;display:block;line-height:1}
 .hero-stats div span{font-weight:800;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
 @media(max-width:720px){.hero-stats{display:none}}
@@ -192,6 +201,56 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
 .wa:hover{transform:translateY(-3px)}.wa svg{width:24px;height:24px;flex:none}
 @media(max-width:600px){.wa .t{display:none}.wa{padding:16px;right:16px;bottom:16px}}
 
+
+/* ---------- ÚLTIMA JORNADA (video + reel) ---------- */
+.ultima{background:var(--crema);padding-top:clamp(64px,9vw,120px)}
+.ult-head{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:clamp(28px,4vw,44px)}
+.ult-head h2{font-size:clamp(2.1rem,4.6vw,3.7rem);margin-top:14px;max-width:14ch}
+.ult-head h2 em{font-style:italic;color:var(--rojo)}
+.ult-head p{color:var(--gris);font-size:1.08rem;max-width:46ch}
+@media(max-width:860px){.ult-head{grid-template-columns:1fr;align-items:start}}
+.ult-media{display:grid;grid-template-columns:3.16fr 1fr;gap:18px;align-items:stretch}
+.vid{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:var(--radio);overflow:hidden;cursor:pointer;background:#0d1a45;box-shadow:var(--sombra);isolation:isolate;font:inherit;color:#fff;text-align:left}
+.vid img,.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.vid:hover img,.reel:hover img{transform:scale(1.045)}
+.vid::after,.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,26,69,0) 40%,rgba(13,26,69,.82) 100%);z-index:1}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:5}
+.vid.on::after{display:none}
+.m-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:clamp(16px,2.4vw,28px);display:flex;align-items:flex-end;justify-content:space-between;gap:14px}
+.m-cap b{display:block;font-family:var(--fdisplay);font-weight:600;font-size:clamp(1.15rem,2.2vw,1.8rem);line-height:1.08;letter-spacing:-.025em}
+.m-cap small{display:block;font-weight:800;font-size:.8rem;opacity:.85;margin-bottom:6px}
+.play{flex:none;display:inline-flex;align-items:center;gap:10px;background:var(--oro);color:var(--azul);font-weight:900;font-size:.92rem;padding:.7em 1.15em .7em .8em;border-radius:14px 14px 14px 4px;box-shadow:0 10px 26px -8px rgba(247,183,51,.8);transition:transform .25s,background .2s}
+.play i{width:0;height:0;border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent var(--azul)}
+.vid:hover .play,.reel:hover .play{transform:translateY(-3px) rotate(-1.5deg);background:var(--oro-2)}
+.reel{position:relative;display:block;border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra);isolation:isolate;color:#fff;min-height:320px}
+.reel .tag{position:absolute;top:14px;left:14px;z-index:2;display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.92);color:var(--tinta);font-weight:900;font-size:.74rem;padding:.42em .8em;border-radius:100px}
+.reel .tag svg{width:15px;height:15px;color:var(--rojo)}
+.reel .m-cap{flex-direction:column;align-items:flex-start;gap:12px;padding:16px}
+.reel .m-cap b{font-size:1.2rem}
+.reel .play{font-size:.82rem}
+@media(max-width:860px){
+  .ult-media{grid-template-columns:1fr}
+  .reel{aspect-ratio:5/4;min-height:0}
+  .reel img{object-position:50% 22%}
+  .vid .m-cap{flex-direction:column;align-items:flex-start;gap:10px}
+  .vid .m-cap small{display:none}
+  .vid::after{background:linear-gradient(180deg,rgba(13,26,69,0) 18%,rgba(13,26,69,.88) 100%)}
+}
+.ult-foot{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.chip{font-weight:800;font-size:.86rem;color:var(--azul);background:#fff;border:1px solid var(--linea);padding:.5em .95em;border-radius:100px}
+.ult-foot .go{margin-left:auto;font-weight:900;color:var(--rojo);border-bottom:2px solid currentColor;padding-bottom:2px}
+@media(max-width:860px){.ult-foot .go{margin-left:0;margin-top:8px;flex-basis:100%;border:0;text-decoration:underline;text-underline-offset:4px}}
+
+/* galería: ver más + pie visible en táctil */
+.gal-grid figure.extra{display:none}
+.gal-grid.all figure.extra{display:block}
+.gal-more{display:flex;justify-content:center;margin-top:26px}
+@media(max-width:520px){.gal-grid{columns:2;column-gap:10px}.gal-grid figure{margin-bottom:10px;border-radius:12px}.gal-grid figcaption{display:none}}
+@media(hover:none) and (min-width:521px){.gal-grid figcaption{opacity:1;transform:none;font-size:.82rem;padding:12px}}
+#lb .cap{position:absolute;left:0;right:0;bottom:18px;text-align:center;color:#fff;font-weight:800;font-size:.95rem;padding:0 70px}
+#lb .cap span{opacity:.6;font-weight:700;margin-left:8px}
+@media(max-width:600px){#lb{padding:12px}#lb .nav-b{top:auto;bottom:54px;transform:none}#lb img{max-height:74vh}}
+
 /* ---------- AYUDAR ---------- */
 .ayudar{background:var(--crema-2)}
 .ay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:10px}
@@ -244,6 +303,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
     <a href="#mision">La fundación</a>
     <a href="#prog">Qué hacemos</a>
     <a href="#impacto">Impacto</a>
+    <a href="#cabuyaro">Última jornada</a>
     <a href="#galeria">Momentos</a>
     <a href="/3d">Vive la historia</a>
   </div>
@@ -256,6 +316,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
 
 <div id="menu">
   <a href="#mision">La fundación</a>
+  <a href="#cabuyaro">Última jornada</a>
   <a href="/impacto/">Impacto</a>
   <a href="/historias/">Historias</a>
   <a href="/voluntariado/">Voluntariado</a>
@@ -267,7 +328,9 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
 
 <!-- ================= HERO ================= -->
 <header class="hero" id="top">
-  <div class="hero-sky"><div class="sun"></div><canvas id="doves"></canvas></div>
+  <img class="hero-photo" src="./img/cabu-rio.webp" srcset="./img/cabu-rio-m.webp 900w, ./img/cabu-rio.webp 1800w, ./img/cabu-rio-xl.webp 2400w" sizes="100vw" width="1800" height="1200" fetchpriority="high" decoding="async" alt="Atardecer sobre el río Meta en Cabuyaro, durante una jornada de la fundación">
+  <div class="hero-tint"></div>
+  <div class="hero-sky"><canvas id="doves"></canvas></div>
   <div class="hero-grad-bottom"></div>
   <div class="hero-in">
     <span class="kicker">✦ Fundación sin ánimo de lucro · <b>Meta, Colombia</b></span>
@@ -275,7 +338,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
     <p class="lead">Llevamos brigadas de salud, cuidado y amor a los niños, las familias y los adultos mayores de las veredas del Meta. Cada jornada, una sonrisa que se queda.</p>
     <div class="hero-cta">
       <a class="btn btn-oro" href="#ayudar">Quiero ayudar</a>
-      <a class="btn btn-ghost" href="/3d">Vive la historia <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="#cabuyaro"><span aria-hidden="true">▶</span> Ver la última jornada</a>
     </div>
   </div>
   <div class="hero-stats">
@@ -283,6 +346,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
     <div><b data-count="6">0</b><span>Veredas</span></div>
     <div><b data-count="900" data-suffix="+">0</b><span>Sonrisas</span></div>
   </div>
+  <div class="hero-place">Río Meta · Cabuyaro</div>
   <a class="hero-scroll" href="#mision"><span class="mouse"></span>Desliza</a>
 </header>
 
@@ -315,6 +379,35 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
   </div>
 </section>
 
+
+<!-- ================= ÚLTIMA JORNADA: CABUYARO ================= -->
+<section class="section ultima" id="cabuyaro">
+  <div class="wrap">
+    <div class="ult-head">
+      <div>
+        <span class="eyebrow reveal">La jornada más reciente</span>
+        <h2 class="reveal">Cabuyaro, a orillas del <em>río Meta.</em></h2>
+      </div>
+      <p class="reveal">Llegamos con la brigada completa: odontología, peluquería, ropero, atención para las mascotas y una tarde entera para los niños. Mira cómo se vivió.</p>
+    </div>
+    <div class="ult-media reveal">
+      <button class="vid" type="button" data-yt="85jYxATRXgY" aria-label="Reproducir el video: Brigada de salud en Cabuyaro, Meta">
+        <img src="./img/cabu-video.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Voluntarios y comunidad frente al letrero de Cabuyaro, junto al río Meta">
+        <span class="m-cap"><span><small>Video · YouTube</small><b>Brigada de salud en Cabuyaro, Meta</b></span><span class="play"><i></i>Ver el video</span></span>
+      </button>
+      <a class="reel" href="https://www.instagram.com/reel/Dg0oNBvtEoh/" target="_blank" rel="noopener" aria-label="Ver el reel de la jornada en Instagram">
+        <img src="./img/cabu-reel.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Voluntaria de la fundación hablándole a la comunidad en Cabuyaro">
+        <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Reel</span>
+        <span class="m-cap"><b>La jornada en un minuto</b><span class="play"><i></i>Abrir en Instagram</span></span>
+      </a>
+    </div>
+    <div class="ult-foot reveal">
+      <span class="chip">Odontología</span><span class="chip">Peluquería</span><span class="chip">Ropero solidario</span><span class="chip">Jornada veterinaria</span><span class="chip">Niñez</span><span class="chip">Oración</span>
+      <a class="go" href="/historias/cabuyaro/">Leer la historia de Cabuyaro →</a>
+    </div>
+  </div>
+</section>
+
 <!-- ================= QUÉ HACEMOS ================= -->
 <section class="section prog" id="prog">
   <div class="wrap">
@@ -342,6 +435,15 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
       <article class="pcard reveal"><img src="./img/mayores.webp" alt="Adultos mayores">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div>
         <h3>Adultos mayores</h3><p>Visitas y jornadas en hogares geriátricos, para que nadie esté solo.</p></article>
+      <article class="pcard reveal"><img src="./img/cabu-vet-m.webp" alt="Voluntarias atendiendo a un perro en la jornada veterinaria de Cabuyaro" loading="lazy" decoding="async">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="6.5" cy="10" r="2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="17.5" cy="10" r="2"/><path d="M12 11c-2.6 0-5 2.6-5 5 0 1.7 1.3 2.6 2.8 2.6.9 0 1.5-.4 2.2-.4s1.3.4 2.2.4c1.5 0 2.8-.9 2.8-2.6 0-2.4-2.4-5-5-5z"/></svg></div>
+        <h3>Jornada veterinaria</h3><p>Revisión y cuidado para las mascotas de la casa, que también son familia.</p></article>
+      <article class="pcard reveal"><img src="./img/cabu-ropero-m.webp" alt="Entrega de ropa a las familias en el ropero solidario" loading="lazy" decoding="async">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l4 2 4-2 5 4-3 3-2-1.5V20H8V9.5L6 11 3 8z"/></svg></div>
+        <h3>Ropero solidario</h3><p>Ropa en buen estado para que cada familia escoja lo que necesita.</p></article>
+      <article class="pcard reveal"><img src="./img/cabu-oracion-m.webp" alt="Voluntario en oración en el espacio de adoración de la jornada" loading="lazy" decoding="async">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v18M7 8h10"/></svg></div>
+        <h3>Fe y oración</h3><p>Un espacio de oración abierto en cada jornada, para quien quiera acercarse.</p></article>
     </div>
   </div>
 </section>
@@ -374,17 +476,35 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
       <h2 class="reveal">Cada rostro es un milagro que ya empezó.</h2>
     </div>
     <div class="gal-grid" id="gal">
-      <figure data-full="./img/comunidad.webp"><img src="./img/comunidad.webp" alt="Jornada en una vereda del Meta" loading="lazy"><figcaption>Jornada en la vereda</figcaption></figure>
-      <figure data-full="./img/ninez.webp"><img src="./img/ninez.webp" alt="Acompañamiento a los niños" loading="lazy"><figcaption>Los niños primero</figcaption></figure>
-      <figure data-full="./img/odonto.webp"><img src="./img/odonto.webp" alt="Brigada de odontología" loading="lazy"><figcaption>Odontología</figcaption></figure>
-      <figure data-full="./img/mayores2.webp"><img src="./img/mayores2.webp" alt="Jornada con adultos mayores" loading="lazy"><figcaption>Con nuestros mayores</figcaption></figure>
-      <figure data-full="./img/jornada.webp"><img src="./img/jornada.webp" alt="Comunidad reunida" loading="lazy"><figcaption>Toda la comunidad</figcaption></figure>
-      <figure data-full="./img/donacion.webp"><img src="./img/donacion.webp" alt="Entrega de ayudas" loading="lazy"><figcaption>Entrega de ayudas</figcaption></figure>
-      <figure data-full="./img/vereda.webp"><img src="./img/vereda.webp" alt="Brigada al aire libre" loading="lazy"><figcaption>Hasta la última casa</figcaption></figure>
-      <figure data-full="./img/alegria.webp"><img src="./img/alegria.webp" alt="Familias y voluntarios" loading="lazy"><figcaption>Alegría compartida</figcaption></figure>
-      <figure data-full="./img/ropa.webp"><img src="./img/ropa.webp" alt="Entrega de ropa" loading="lazy"><figcaption>Lo necesario, con cariño</figcaption></figure>
-      <figure data-full="./img/sonrisa.webp"><img src="./img/sonrisa.webp" alt="Una sonrisa" loading="lazy"><figcaption>El milagro de una sonrisa</figcaption></figure>
+      <figure data-full="./img/cabu-fila.webp"><img src="./img/cabu-fila-m.webp" alt="Niños haciendo fila para registrarse en la jornada de Cabuyaro" loading="lazy" decoding="async"><figcaption>Los niños primero</figcaption></figure>
+      <figure data-full="./img/cabu-odonto.webp"><img src="./img/cabu-odonto-m.webp" alt="Odontólogas atendiendo al aire libre en Cabuyaro" loading="lazy" decoding="async"><figcaption>Odontología en la vereda</figcaption></figure>
+      <figure data-full="./img/cabu-cachorro.webp"><img src="./img/cabu-cachorro-m.webp" alt="Cachorro atendido en la jornada veterinaria" loading="lazy" decoding="async"><figcaption>También ellos sonríen</figcaption></figure>
+      <figure data-full="./img/cabu-corte.webp"><img src="./img/cabu-corte-m.webp" alt="Voluntario cortándole el cabello a un señor de la comunidad" loading="lazy" decoding="async"><figcaption>Un corte, una alegría</figcaption></figure>
+      <figure data-full="./img/cabu-ropero.webp"><img src="./img/cabu-ropero-m.webp" alt="Familias escogiendo ropa en el ropero solidario" loading="lazy" decoding="async"><figcaption>Ropero solidario</figcaption></figure>
+      <figure data-full="./img/cabu-ninos.webp"><img src="./img/cabu-ninos-m.webp" alt="Niños caminando entre globos durante la jornada" loading="lazy" decoding="async"><figcaption>Tarde de niños</figcaption></figure>
+      <figure data-full="./img/cabu-vet.webp"><img src="./img/cabu-vet-m.webp" alt="Voluntarias revisando a un perro" loading="lazy" decoding="async"><figcaption>Jornada veterinaria</figcaption></figure>
+      <figure data-full="./img/cabu-registro.webp"><img src="./img/cabu-registro-m.webp" alt="Voluntario registrando a la comunidad junto al pendón de la fundación" loading="lazy" decoding="async"><figcaption>Uno por uno</figcaption></figure>
+      <figure data-full="./img/cabu-letrero.webp"><img src="./img/cabu-letrero-m.webp" alt="Letrero Yo amo Cabuyaro junto al río Meta" loading="lazy" decoding="async"><figcaption>Cabuyaro, Meta</figcaption></figure>
+      <figure data-full="./img/cabu-peinado.webp"><img src="./img/cabu-peinado-m.webp" alt="Voluntaria peinando a una joven de la comunidad" loading="lazy" decoding="async"><figcaption>Cuidado con cariño</figcaption></figure>
+      <figure data-full="./img/cabu-charla.webp"><img src="./img/cabu-charla-m.webp" alt="Voluntario hablándole a las familias reunidas" loading="lazy" decoding="async"><figcaption>Con toda la comunidad</figcaption></figure>
+      <figure data-full="./img/cabu-velas.webp"><img src="./img/cabu-velas-m.webp" alt="Caminata con velas en la noche de la jornada" loading="lazy" decoding="async"><figcaption>La noche de las velas</figcaption></figure>
+      <figure class="extra" data-full="./img/cabu-corte-nino.webp"><img src="./img/cabu-corte-nino-m.webp" alt="Voluntario cortándole el cabello a un niño" loading="lazy" decoding="async"><figcaption>Peluquería para todos</figcaption></figure>
+      <figure class="extra" data-full="./img/cabu-cachorro-2.webp"><img src="./img/cabu-cachorro-2-m.webp" alt="Cachorro durante la revisión veterinaria" loading="lazy" decoding="async"><figcaption>Pacientes de cuatro patas</figcaption></figure>
+      <figure class="extra" data-full="./img/cabu-equipo.webp"><img src="./img/cabu-equipo-m.webp" alt="Equipo de voluntarios reunido antes de empezar la jornada" loading="lazy" decoding="async"><figcaption>Antes de empezar</figcaption></figure>
+      <figure class="extra" data-full="./img/cabu-oracion.webp"><img src="./img/cabu-oracion-m.webp" alt="Voluntario en oración" loading="lazy" decoding="async"><figcaption>Fe que mueve</figcaption></figure>
+      <figure class="extra" data-full="./img/cabu-rio.webp"><img src="./img/cabu-rio-m.webp" alt="Atardecer sobre el río Meta" loading="lazy" decoding="async"><figcaption>El río Meta al caer la tarde</figcaption></figure>
+      <figure class="extra" data-full="./img/comunidad.webp"><img src="./img/comunidad.webp" alt="Jornada en una vereda del Meta" loading="lazy"><figcaption>Jornada en la vereda</figcaption></figure>
+      <figure class="extra" data-full="./img/ninez.webp"><img src="./img/ninez.webp" alt="Acompañamiento a los niños" loading="lazy"><figcaption>Los niños primero</figcaption></figure>
+      <figure class="extra" data-full="./img/odonto.webp"><img src="./img/odonto.webp" alt="Brigada de odontología" loading="lazy"><figcaption>Odontología</figcaption></figure>
+      <figure class="extra" data-full="./img/mayores2.webp"><img src="./img/mayores2.webp" alt="Jornada con adultos mayores" loading="lazy"><figcaption>Con nuestros mayores</figcaption></figure>
+      <figure class="extra" data-full="./img/jornada.webp"><img src="./img/jornada.webp" alt="Comunidad reunida" loading="lazy"><figcaption>Toda la comunidad</figcaption></figure>
+      <figure class="extra" data-full="./img/donacion.webp"><img src="./img/donacion.webp" alt="Entrega de ayudas" loading="lazy"><figcaption>Entrega de ayudas</figcaption></figure>
+      <figure class="extra" data-full="./img/vereda.webp"><img src="./img/vereda.webp" alt="Brigada al aire libre" loading="lazy"><figcaption>Hasta la última casa</figcaption></figure>
+      <figure class="extra" data-full="./img/alegria.webp"><img src="./img/alegria.webp" alt="Familias y voluntarios" loading="lazy"><figcaption>Alegría compartida</figcaption></figure>
+      <figure class="extra" data-full="./img/ropa.webp"><img src="./img/ropa.webp" alt="Entrega de ropa" loading="lazy"><figcaption>Lo necesario, con cariño</figcaption></figure>
+      <figure class="extra" data-full="./img/sonrisa.webp"><img src="./img/sonrisa.webp" alt="Una sonrisa" loading="lazy"><figcaption>El milagro de una sonrisa</figcaption></figure>
     </div>
+    <div class="gal-more"><button class="btn btn-azul" id="galMore" type="button">Ver más momentos</button></div>
   </div>
 </section>
 
@@ -433,7 +553,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
         <p class="sub">Escríbenos si quieres donar, ser voluntario o invitarnos a tu comunidad. Respondemos con el corazón.</p>
         <a class="btn btn-oro" href="https://www.instagram.com/fund._sonrisas_milagrosas/" target="_blank" rel="noopener">Escríbenos por Instagram</a>
         <nav style="margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:800;font-size:.92rem">
-          <a href="/donar/" style="opacity:.9">Donar</a><a href="/impacto/" style="opacity:.9">Impacto</a><a href="/historias/" style="opacity:.9">Historias</a><a href="/voluntariado/" style="opacity:.9">Voluntariado</a><a href="/proxima-jornada/" style="opacity:.9">Próxima jornada</a><a href="/preguntas/" style="opacity:.9">Preguntas</a><a href="/transparencia/" style="opacity:.9">Transparencia</a><a href="/3d" style="opacity:.9">Vive la historia</a>
+          <a href="/donar/" style="opacity:.9">Donar</a><a href="/impacto/" style="opacity:.9">Impacto</a><a href="/historias/" style="opacity:.9">Historias</a><a href="/historias/cabuyaro/" style="opacity:.9">Cabuyaro</a><a href="/voluntariado/" style="opacity:.9">Voluntariado</a><a href="/proxima-jornada/" style="opacity:.9">Próxima jornada</a><a href="/preguntas/" style="opacity:.9">Preguntas</a><a href="/transparencia/" style="opacity:.9">Transparencia</a><a href="/3d" style="opacity:.9">Vive la historia</a>
         </nav>
       </div>
       <div>
@@ -450,7 +570,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
       </div>
     </div>
     <div class="foot-base">
-      <span>Fundación Sonrisas Milagrosas · {{AÑO}} · Colombia</span>
+      <span>Fundación Sonrisas Milagrosas · <span class="year">2026</span> · Colombia</span>
       <span>Sitio diseñado por <a href="https://www.instagram.com/" target="_blank" rel="noopener">BASHI</a></span>
     </div>
   </div>
@@ -460,7 +580,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
 <a class="wa" href="https://wa.me/57XXXXXXXXXX" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm0 2a8 8 0 11-4.2 14.8l-.3-.2-2.8.7.7-2.7-.2-.3A8 8 0 0112 4z"/></svg><span class="t">Escríbenos</span></a>
 
 <!-- lightbox -->
-<div id="lb"><button class="x" aria-label="Cerrar">✕</button><button class="nav-b prev" aria-label="Anterior">‹</button><img src="" alt=""><button class="nav-b next" aria-label="Siguiente">›</button></div>
+<div id="lb"><button class="x" aria-label="Cerrar">✕</button><button class="nav-b prev" aria-label="Anterior">‹</button><img src="" alt=""><button class="nav-b next" aria-label="Siguiente">›</button><div class="cap"></div></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -472,7 +592,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* año */
-  document.body.innerHTML=document.body.innerHTML.replace('{{AÑO}}',new Date().getFullYear());
+  $$('.year').forEach(function(e){e.textContent=new Date().getFullYear()});
 
   /* nav solid */
   var nav=$('#nav');
@@ -507,11 +627,12 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
     });
     // parallax hero text
     gsap.to('.hero-in',{scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true},y:120,opacity:.3,ease:'none'});
+    if(!reduce)gsap.to('.hero-photo',{scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true},yPercent:7,scale:1.06,ease:'none'});
     // contadores
     $$('[data-count]').forEach(function(el){
       var end=+el.getAttribute('data-count'),suf=el.getAttribute('data-suffix')||'';
       var o={v:0};
-      ScrollTrigger.create({trigger:el,start:'top 90%',once:true,onEnter:function(){
+      ScrollTrigger.create({trigger:el,start:'top 100%',once:true,onEnter:function(){
         gsap.to(o,{v:end,duration:1.6,ease:'power2.out',onUpdate:function(){el.textContent=Math.round(o.v)+suf}});
       }});
     });
@@ -558,17 +679,43 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.05;letter-spa
     requestAnimationFrame(loop);
   })();
 
+  /* ---------- video de YouTube: carga solo al tocar ---------- */
+  $$('.vid[data-yt]').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(b.classList.contains('on'))return;
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&rel=0&playsinline=1';
+      f.title='Brigada de salud en Cabuyaro, Meta';
+      f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+      b.classList.add('on');b.appendChild(f);
+    });
+  });
+
+  /* ---------- galería: ver más ---------- */
+  (function(){
+    var g=$('#gal'),btn=$('#galMore');if(!g||!btn)return;
+    btn.addEventListener('click',function(){g.classList.add('all');btn.parentNode.style.display='none';if(window.ScrollTrigger)ScrollTrigger.refresh()});
+  })();
+
   /* ---------- lightbox ---------- */
   (function(){
-    var lb=$('#lb'),img=$('#lb img'),figs=$$('#gal figure'),idx=0;
-    function open(i){idx=(i+figs.length)%figs.length;img.src=figs[idx].getAttribute('data-full');lb.classList.add('open');document.documentElement.classList.add('lock')}
-    function close(){lb.classList.remove('open');document.documentElement.classList.remove('lock')}
-    figs.forEach(function(f,i){f.addEventListener('click',function(){open(i)})});
+    var lb=$('#lb'),img=$('#lb img'),cap=$('#lb .cap'),all=$$('#gal figure'),idx=0,g=$('#gal');
+    function list(){return g.classList.contains('all')?all:all.filter(function(f){return !f.classList.contains('extra')})}
+    function open(i){var figs=list();idx=(i+figs.length)%figs.length;var f=figs[idx],c=f.querySelector('figcaption');
+      img.src=f.getAttribute('data-full');img.alt=f.querySelector('img').alt;
+      cap.innerHTML='';cap.appendChild(document.createTextNode(c?c.textContent:''));var s=document.createElement('span');s.textContent=(idx+1)+' / '+figs.length;cap.appendChild(s);
+      lb.classList.add('open');document.documentElement.classList.add('lock')}
+    function close(){lb.classList.remove('open');document.documentElement.classList.remove('lock');img.src=''}
+    all.forEach(function(f){f.addEventListener('click',function(){open(list().indexOf(f))})});
     $('#lb .x').addEventListener('click',close);
     $('#lb .next').addEventListener('click',function(e){e.stopPropagation();open(idx+1)});
     $('#lb .prev').addEventListener('click',function(e){e.stopPropagation();open(idx-1)});
     lb.addEventListener('click',function(e){if(e.target===lb)close()});
     document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')open(idx+1);if(e.key==='ArrowLeft')open(idx-1)});
+    var x0=null;
+    lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+    lb.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>48)open(idx+(d<0?1:-1))},{passive:true});
   })();
 })();
 </script>

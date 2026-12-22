@@ -35,7 +35,7 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.08;letter-spa
 #nav.solid,body.interior #nav{background:rgba(255,247,236,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--linea);padding-block:10px}
 .brand{display:flex;align-items:center;gap:12px;font-family:var(--fdisplay);font-weight:600;font-size:1.12rem;color:var(--azul)}
 .brand .mark{width:42px;height:42px;flex:none;border-radius:12px;background:var(--azul);display:grid;place-items:center;box-shadow:var(--sombra)}
-.brand .mark svg{width:26px;height:26px}
+.brand .mark svg{width:26px;height:26px;color:#fff}
 .brand small{display:block;font-family:var(--fbody);font-weight:800;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
 .nav-links{display:flex;align-items:center;gap:26px;font-weight:800;font-size:.95rem}
 .nav-links a{color:var(--tinta);opacity:.9;transition:opacity .2s}
