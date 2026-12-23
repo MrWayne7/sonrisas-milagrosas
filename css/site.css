@@ -115,3 +115,29 @@ h1,h2,h3{font-family:var(--fdisplay);font-weight:600;line-height:1.08;letter-spa
 .wa svg{width:24px;height:24px;flex:none}
 .wa .t{font-size:.95rem}
 @media(max-width:600px){.wa .t{display:none}.wa{padding:16px;right:16px;bottom:16px}}
+
+/* ============ IDENTIDAD v3: misma voz que la portada (Archivo, colores planos, sin esquinas redondas) ============ */
+:root{--fbody:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;--fdisplay:"Archivo",system-ui,sans-serif;--crema:#fff;--crema-2:#fff6d6;--oro:#ffc629;--oro-2:#ffc629;--tinta:#0e1633;--linea:#0e1633;--radio:0px}
+body{font-weight:450;letter-spacing:0;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-stretch:62%;font-weight:800;text-transform:uppercase;letter-spacing:-.012em;line-height:.9;text-wrap:balance}
+.brand{font-stretch:125%;font-weight:900;letter-spacing:-.05em;font-size:1.05rem}
+.brand small{font-stretch:100%;font-weight:600;letter-spacing:.04em}
+.brand .mark{border-radius:50%}
+.nav-links{font-weight:600}
+.eyebrow{font-weight:700;letter-spacing:.04em;color:var(--rojo)}
+.btn{border-radius:0;font-weight:700;box-shadow:none}
+.phero{background:var(--azul)}
+.phero .ring{display:none}
+.phero h1{font-size:clamp(3rem,10vw,9rem);color:var(--oro);line-height:.86}
+.phero p{font-weight:500}
+.card,.dona-box,.note,figure,img{border-radius:0!important}
+.card{box-shadow:none;border:3px solid var(--tinta)}
+.firma{font-style:normal;font-stretch:88%;font-weight:700;letter-spacing:-.02em}
+.stats .n{font-stretch:125%;font-weight:900;letter-spacing:-.06em;color:var(--azul)}
+#menu a{font-stretch:62%;font-weight:800;text-transform:uppercase}
+.foot h3{font-size:clamp(2.2rem,5vw,4rem);color:var(--oro);line-height:.9}
+.foot h4{font-stretch:62%;font-weight:800;letter-spacing:0;font-size:1.1rem;opacity:1;color:var(--oro)}
+.wa{border-radius:50%}
+@view-transition{navigation:auto}
+@media(prefers-reduced-motion:no-preference){::view-transition-old(root){animation:none}::view-transition-new(root){animation:abre .75s cubic-bezier(.7,0,.2,1)}}
+@keyframes abre{from{clip-path:circle(0 at 50% 118%)}to{clip-path:circle(160% at 50% 118%)}}
