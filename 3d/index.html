@@ -546,7 +546,7 @@ html.lenis,html.lenis body{height:auto;}
       <h2>Cómo ayudar</h2>
       <p class="pedido-txt">Puedes donar, ser voluntario o invitarnos a tu comunidad. Con muy poco, la brigada llega a una vereda entera. Escríbenos y ponemos tu sonrisa en la obra.</p>
       <div class="pedido-cta">
-        <a class="btn btn-white" id="cta-mail" href="mailto:hola@sonrisasmilagrosas.org?subject=Quiero%20ayudar">Quiero ayudar</a>
+        <a class="btn btn-white" id="cta-mail" href="https://wa.me/573217488115?text=Hola%2C%20quiero%20ayudar." target="_blank" rel="noopener">Quiero ayudar</a>
         <a class="btn btn-line" id="cta-ig" href="https://www.instagram.com/fund._sonrisas_milagrosas/" target="_blank" rel="noopener">Ver Instagram</a>
       </div>
       <div class="clocks">
@@ -565,7 +565,7 @@ html.lenis,html.lenis body{height:auto;}
     <div class="foot-cols">
       <div><h3>Dónde estamos</h3><p>Villavicencio, Meta<br>Acacías, Meta</p><p>Veredas del Meta, Colombia</p></div>
       <div><h3>Ir a</h3><p><a href="#taller">La fundación</a><br><a href="#obra">Jornadas</a><br><a href="#lab">Qué hacemos</a><br><a href="#archivo">Historia</a><br><a href="#pedido">Ayudar</a></p></div>
-      <div><h3>Contacto</h3><p><a id="foot-mail" href="mailto:hola@sonrisasmilagrosas.org">hola@sonrisasmilagrosas.org</a><br><a id="foot-ig" href="https://www.instagram.com/fund._sonrisas_milagrosas/" target="_blank" rel="noopener">Instagram</a></p><p>Fundación sin ánimo de lucro</p></div>
+      <div><h3>Contacto</h3><p><a id="foot-wa" href="https://wa.me/573217488115" target="_blank" rel="noopener">WhatsApp 321 748 8115</a><br><a id="foot-ig" href="https://www.instagram.com/fund._sonrisas_milagrosas/" target="_blank" rel="noopener">Instagram</a></p><p>Fundación sin ánimo de lucro</p></div>
     </div>
     <div class="foot-base"><span>Fundación Sonrisas Milagrosas — Meta, Colombia</span><span>Sitio diseñado por BASHI</span></div>
   </div>
@@ -579,7 +579,6 @@ html.lenis,html.lenis body{height:auto;}
    CONFIG — cambia aquí el contacto real de la marca
    ============================================================ */
 var CONFIG = {
-  email: 'hola@sonrisasmilagrosas.org',
   instagram: 'https://www.instagram.com/fund._sonrisas_milagrosas/'
 };
 
@@ -641,9 +640,6 @@ var heroMax = 1;
 
 /* ---------- contacto ---------- */
 (function(){
-  var mail = 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent('Quiero ayudar — Fundación Sonrisas Milagrosas');
-  var a = $('#cta-mail'); if (a) a.href = mail;
-  var f = $('#foot-mail'); if (f){ f.href = 'mailto:' + CONFIG.email; f.textContent = CONFIG.email; }
   ['#cta-ig', '#foot-ig'].forEach(function(id){ var e = $(id); if (e) e.href = CONFIG.instagram; });
 })();
 
